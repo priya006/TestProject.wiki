@@ -17,7 +17,7 @@ The commit made by release plug in is fully automated. There is a work around fo
 # ##Advanvantage & DisAdvantage of using Docker in dev, testing & deploying
 
 
-**pros:**
+**Pros:**
 
 **Develop:**
 A container runs in its own isolated runtime environment with process space and a network stack. This makes it easier to deal with security issues. For example, if there is a malicious script that ends up running on a container, only that container is affected and all other containers are safe
