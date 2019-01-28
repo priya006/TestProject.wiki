@@ -1,4 +1,4 @@
-#Advanvantage & DisAdvantage of VCS(gitHub)
+##Advanvantage & DisAdvantage of VCS(gitHub)
 
 
 **Advanvantage:**
@@ -14,4 +14,4 @@ The commit made by release plug in is fully automated. There is a work around fo
 
 
 
-#Advanvantage & DisAdvantage of using Docker in dev, testing & deploying
+##Advanvantage & DisAdvantage of using Docker in dev, testing & deploying
