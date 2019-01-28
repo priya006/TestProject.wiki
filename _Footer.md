@@ -42,3 +42,6 @@ Docker has some gaps in documentation which is making testing in docker a comple
 
 **Deploy:**
 **Increased** complexity due to an additional layer. This affects not only the deployment but also the development and build
+
+
+# How do you choose which language to use for a given task? How did you choose the language
