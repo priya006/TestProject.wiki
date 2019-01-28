@@ -51,4 +51,10 @@ Docker has some gaps in documentation which is making testing in docker a comple
 
 # Testing Methodology (Pls Find all the answers below)
 
-1. 
+1. QA should be involved from Design process, implementation. If the QA knows the implementation details  it is easy to do the right testing. Code REVIEW plays a vital role in coming up with test cases.
+
+2. If there are wire frames available I will try to break down the wire frames and write test condition first. Gp over those with developers and get there ideas and ask  intelligent questions.
+
+3. If the developer needs a fast  green signal from Qa it is good to do manual testing, If the tests has to go to regression suite or test cases going to  slightly be different for each case not a big difference  those cases automated testing are needed
+
+4. First of all I want to make sure the new feature works ok. If there is a bug it is easy to ask the dev to fix. Since the change will be fresh in there minds. Regression testing is a mandate here. If i have a regression suite I will run them parallel  as i am doing feature testing. I will not concentrate on security & performance testing as a team is doing that.
