@@ -28,3 +28,17 @@ If you need to perform an upgrade during a product’s release cycle, you can ea
 
 **Deploy:**
 Rapid deployment is possible with docker. Docker manages to reduce deployment to seconds. This is due to the fact that it creates a container for every process and does not boot an OS. Data can be created and destroyed without worry that the cost to bring it up again would be higher than what is affordable
+
+
+
+
+**Cons:**
+
+Develop:
+Less flexibility in operating systems. You need to start a new server to be able to run containers with different operating systems
+
+**Test:**
+Docker has some gaps in documentation which is making testing in docker a complex thing sometimes.
+
+**Deploy:**
+**Increased** complexity due to an additional layer. This affects not only the deployment but also the development and build
