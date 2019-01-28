@@ -47,3 +47,8 @@ Docker has some gaps in documentation which is making testing in docker a comple
 # How do you choose which language to use for a given task? How did you choose the language
 
 1. First of all I will think which language I am comfortable with and in this case I can run a  java program with dockerFile, I need Fileread  and write fucntionality. Which is easy to do in java.
+
+
+# Testing Methodology (Pls Find all the answers below)
+
+1. 
